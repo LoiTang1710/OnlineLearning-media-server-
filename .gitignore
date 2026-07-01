@@ -1,0 +1,18 @@
+# Bỏ qua môi trường ảo (Bắt buộc)
+.venv/
+venv/
+ENV/
+
+# Bỏ qua toàn bộ file ảnh/video tĩnh do người dùng upload khi test dưới local
+storage/
+
+# Bỏ qua các file cache của Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Bỏ qua file cấu hình môi trường ẩn (nếu sau này bạn có dùng file .env)
+.env
